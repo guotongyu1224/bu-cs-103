@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(250, 249, 161, 0.87);
+    text-align: center;
+}
+
+#page-wrapper{
+    width: 65vw;
+    margin: 180px auto;
+    text-align: center;
+    background-color: rgba(243, 198, 213, 0.82);
+}
+
+
+#input-area{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 3%;
+}
+
+label{
+    font: normal calc(2px + 1.8vw) "Palyfair Display", serif;
+    justify-content: space-around;
+    color: rgba(244, 62, 193, 0.88);
+}
+
+#input{
+    font: normal calc(2px + 1.3vw) "Palyfair Display", serif;
+    justify-content: space-around;
+    color: #ef9abc;
+}
+
+button{
+    font: bold calc(2px + 1.2vw) Lato, sans-serif;
+    justify-content: space-around;
+    margin-left: 6px;
+    color: #16b4f6;
+}
+
+#output {
+    padding-bottom: 4%;
+    font: bold calc(2px + 2vw) "Palyfair Display", serif;
+    color: #f4478a;
+}
+
+

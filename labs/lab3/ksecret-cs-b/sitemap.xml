@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset schemaLoation="https://www.sitemaps.org/schemas/sitemap/0.9/">
+    <url>
+        <loc>cs-103/labs/lab-3/</loc>
+        <priority>1</priority>
+        <lastmod>02-13-2026</lastmod>
+    </url>
+    <url>
+        <loc>cs-103/labs/lab-4/</loc>
+        <priority>1</priority>
+        <lastmod>0.8</lastmod>
+        <url>
+            <loc>cs-103/labs/lab-5/</loc>
+            <priority>1</priority>
+            <lastmod>0.7</lastmod>
+        </url>
+    </url>
+</urlset>

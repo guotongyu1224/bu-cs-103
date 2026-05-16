@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #faefd0;
+    text-align: center;
+}
+
+#page-wrapper{
+    width: 100%;
+}
+
+header{
+    background-color: #1D3557;
+    text-align: center;
+    padding: 1%;
+    border-bottom: 4px solid #efbf44
+}
+
+header h1 {
+    color: #f2c230;
+    font: bold calc(2px + 3vw) "Cinzel Decorative", Georgia, serif;
+    margin-bottom: 12px;
+}
+
+header p{
+    color: #f7e2a2;
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+}
+
+#nav-main{
+    border-top: 4px solid #efbf44;
+    border-bottom: 4px solid #c89b1e;
+}
+
+nav{
+    background-color: #F4D35E;
+}
+
+nav ul{
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    font: normal calc(2px + 0.9vw) "IM Fell English", Georgia, serif;
+    display: flex;
+    justify-content: center;
+}
+
+nav li{
+    display: inline-block;
+    border: 4px solid #f6a232;
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+    background-color: #efb842;
+    width: 14.1%;
+    padding: 0.7%;
+    margin: 0.5%;
+}
+
+nav li:hover{
+    background-color: #FFD166;
+}
+
+nav a{
+    color: #7a1200;
+    text-decoration: none;
+    font: normal calc(2px + 0.9vw) "IM Fell English", Georgia, serif;
+}
+
+nav a:hover{
+    color: #970606;
+}
+
+main{
+    background-color: #f7eedc;
+    width: 70%;
+    margin: auto;
+    padding: 5%;
+    height: auto;
+}
+
+
+main h3{
+    font: bold calc(2px + 3vw) "Cinzel Decorative", Georgia, serif;
+    color: #7a1200;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+main h4{
+    font: bold calc(2px + 2vw) "Cinzel Decorative", Georgia, serif;
+    color: #9a3a00;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+main p{
+    font: bold calc(2px + 1.6vw) "IM Fell English", Georgia, serif;
+    color: #4b2e20;
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+}
+
+footer{
+    background-color: #1D3557;
+    text-align: center;
+    padding: 18px;
+    border-top:4px solid #efbf44;
+}
+
+footer p {
+    color: #f2c230;
+}
+
+footer * {
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+}
+
+footer a{
+    color: #ffe08a;
+    text-decoration: none;
+}

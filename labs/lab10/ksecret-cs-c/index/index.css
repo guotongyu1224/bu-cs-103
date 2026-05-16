@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    height: 100%;
+    background-color: #b9cdf1;
+}
+
+#page-wrapper{
+    width: 100%;
+    height: 100vh;
+    margin-top: 3%;
+    padding: 2%;
+    text-align: center;
+}
+
+div p{
+    color: #022461;
+    font: bold calc(2px + 2vw) "Changa One", sans-serif;
+}
+
+#input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 4% auto;
+    font: bold calc(2px + 2.5vw) "Changa One", sans-serif;
+    background-color: #f6f5e4;
+    color: #0548bf;
+    border: 4px solid #da9ce4;
+}
+
+label{
+    color: #0340ae;
+    font: bold calc(2px + 4vw) "Changa One", sans-serif;
+}
+
+button{
+    font: bold calc(2px + 1.5vw) "Changa One", sans-serif;
+    padding: 0.6% 1.3%;
+    margin-left: 20px;
+    background-color: #da9ce4;
+    color: #0548bf;
+    border: 2px solid #d900ff;
+}
+
+#output{
+    font: bold calc(2px + 4vw) "Changa One", sans-serif;
+    margin-top: 4%;
+    color: #0548bf;
+}
+
+#credits{
+    margin-top: 5%;
+    height:100vh;
+}
+
+#footer{
+    background-color: #81aaf4;
+}
+#footer p{
+    text-align: center;
+    font: bold calc(2px + 1.5vw) "Changa One", sans-serif;
+}

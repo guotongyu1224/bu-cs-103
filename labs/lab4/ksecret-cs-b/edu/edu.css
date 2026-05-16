@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1000px;
+    background-color: #FF8F8F;
+    margin: auto;
+    text-align: center;
+}
+
+header{
+    background-color: #B7A3E3;
+}
+
+header h1 {
+    color: #940eef;
+}
+
+header p{
+    color: #294ef4;
+}
+
+nav, footer{
+    background-color: #2595f6;
+}
+
+nav a, main a, footer a{
+    color: #594d39;
+}
+
+nav li{
+    display: inline;
+}
+
+main{
+    background-color: #FFF1CB;
+    padding: 20px 0;
+}
+
+main h2 {
+    color: #026fbd;
+}
+
+main ol {
+    color: #0878e8;
+}
+
+footer p {
+    color: #013273;
+}

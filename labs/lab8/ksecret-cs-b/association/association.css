@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f3dd98;
+    text-align: center;
+}
+
+#page-wrapper{
+    width: 80vw;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#nav-main{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+header{
+    background-color: #ADA2FF;
+    padding: 1%;
+}
+
+header h1 {
+    color: #9c1bea;
+    font: bold calc(2px + 3vw) Lato, sans-serif;
+}
+
+header p{
+    color: #d43af6;
+    font: normal calc(2px + 1vw) "Palyfair Display", serif;
+}
+
+nav{
+    background-color: #C0DEFF;
+    padding: 3%;
+    width : 30%;
+}
+
+nav a{
+    color: #2e75f6;
+    text-decoration: none;
+}
+
+nav *{
+    font: normal calc(2px + 0.9vw) "Palyfair Display", serif;
+}
+
+nav ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+nav li{
+    border: 4px solid #d887e8;
+    padding: 3%;
+    margin: 25% auto;
+    background-color: #f8ee80;
+    text-align: center;
+    width: 70%;
+}
+
+main{
+    background-color: #FFE5F1;
+    padding: 20px 0;
+    height: 100vh;
+    text-align: center;
+    width: 70%;
+}
+
+main h2{
+    color: #df00f8;
+    font: bold calc(2px + 2.2vw) Lato, sans-serif;
+}
+
+main h4{
+    color: #e360f1;
+    font: normal calc(2px + 1.8vw) "Palyfair Display", serif;
+}
+
+main p{
+    width: 80%;
+    margin: auto;
+    color: #0b0ba3;
+    font: normal calc(2px + 1.4vw) "Palyfair Display", serif;
+}
+
+main *{
+    margin-bottom: 3%;
+}
+
+footer{
+    background-color: #C0DEFF;
+}
+
+footer a {
+    color: #2e75f6;
+    text-decoration: none;
+}
+
+footer p {
+    color: #0047c8;
+}
+
+footer * {
+    font: normal calc(2px + 1vw) "Palyfair Display", serif;
+}
+
+@media screen and (max-width: 1000px) {
+    #nav-main{
+        flex-direction: column;
+    }
+
+    nav, main{
+        width: 100%;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    nav li{
+        width: 18%;
+        padding: 1%;
+        margin: 1%;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    main{
+        height: 100vh;
+    }
+
+    main*{
+        margin: 5% 0;
+    }
+}

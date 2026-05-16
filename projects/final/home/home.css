@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F4e7c5;
+    text-align: center;
+}
+
+#page-wrapper{
+    width: 100%;
+}
+
+#one, #two{
+    display: none;
+}
+
+header{
+    background-color: #8b0000;
+    text-align: center;
+    padding: 1%;
+    border-bottom: 4px solid #d9aa00
+}
+
+header h1 {
+    color: #f4c400;
+    font: bold calc(2px + 3vw) "Cinzel Decorative", Georgia, serif;
+    margin-bottom: 12px;
+}
+
+header p{
+    color: #ffe08a;
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+}
+
+header label{
+    color: #f4c400;
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+}
+
+header button{
+    font: bold calc(2px + 0.7vw) "Changa One", sans-serif;
+    padding: 5px 12px;
+    margin-left: 15px;
+    background-color: #f4b400;
+    color: #7a0000;
+    border: 2px solid #7a0000;
+}
+
+header button:hover{
+    background-color: #FFD166;
+}
+
+header input{
+    font: normal calc(2px + 0.8vw) "IM Fell English", Georgia, serif;
+    justify-content: space-around;
+    color: #393839;
+}
+
+#nav-main{
+    border-top: 4px solid #d9aa00;
+    border-bottom: 4px solid #d9aa00;
+    padding: 18px 0;
+}
+
+nav{
+    background-color: #590101;
+}
+
+#nav-footer{
+    display: none;
+}
+
+nav ul{
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    font: normal calc(2px + 0.9vw) "IM Fell English", Georgia, serif;
+    display: flex;
+    justify-content: center;
+}
+
+nav li{
+    display: inline-block;
+    border: 4px solid #f68e05;
+    background-color: #fab404;
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+    width: 14.1%;
+    padding: 0.7%;
+    margin: 0.5%;
+}
+
+nav li:hover{
+    background-color: #FFD166;
+}
+
+nav a{
+    color: #502a03;
+    text-decoration: none;
+    font: normal calc(2px + 0.9vw) "IM Fell English", Georgia, serif;
+}
+
+nav a:hover{
+    color: #970606;
+}
+
+main{
+    background-color: #FFF4dc;
+    width: 70%;
+    margin: auto;
+    padding: 5%;
+    height: auto;
+}
+
+
+main h2{
+    font: bold calc(2px + 3vw) "Cinzel Decorative", Georgia, serif;
+    color: #8f0000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+main h3{
+    font: bold calc(2px + 2vw) "Cinzel Decorative", Georgia, serif;
+    color: #8f0000;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+main p{
+    font: bold calc(2px + 1.6vw) "IM Fell English", Georgia, serif;
+    color: #4a2c1d;
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+}
+
+main ul{
+    padding-left: 0;
+    display: inline;
+    width: 70%;
+    margin: 30px auto;
+}
+
+main li{
+    font: bold calc(2px + 1.2vw) "IM Fell English", Georgia, serif;
+    margin: 20px auto;
+
+}
+
+main a{
+    color: #af5b05;
+}
+
+main a:hover{
+    color: #970606;
+}
+
+.here{
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+}
+
+main img{
+    display: block;
+    margin:20px auto;
+    width: 70%;
+    border: 4px solid #d9aa00;
+}
+
+
+footer{
+    background-color: #8f0000;
+    text-align: center;
+    padding: 1vh 1vw;
+    border-top:4px solid #b17901;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    color: #f4c400;
+}
+
+
+footer p {
+    color: #f4c400;
+}
+
+footer * {
+    font: normal calc(2px + 1vw) "IM Fell English", Georgia, serif;
+}
+
+footer a{
+    color: #ffc956;
+    text-decoration: none;
+}
+
+#time-date{
+    width: 25%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: baseline;
+}
+

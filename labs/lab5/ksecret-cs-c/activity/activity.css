@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+div{
+    width: 80vw;
+    margin: 0 auto;
+}
+
+body{
+    background-color: #9d1cf6;
+    text-align: center;
+}
+
+header{
+    background-color: #ADA2FF;
+}
+
+header h1 {
+    color: #9c1bea;
+    font: bold calc(2px + 6vw) Creepster, fantasy;
+}
+
+header p{
+    color: #d43af6;
+    font: bold calc(2px + 2vw) Creepster, fantasy;
+}
+
+nav, footer{
+    background-color: #C0DEFF;
+}
+
+nav{
+    padding: 3%
+}
+
+nav a, footer a {
+    color: #2e75f6;
+    text-decoration: none;
+}
+
+nav li{
+    display: inline;
+    border: 4px solid #d887e8;
+    padding: 1% 1%;
+    margin: 0 2%;
+    background-color: #edd598;
+}
+
+header h1{
+    font-size: calc(2px + 4.5vw);
+}
+
+header p{
+    font-size: calc(2px + 1.3vw);
+}
+
+footer *{
+    font-size: calc(2px + 1vw);
+}
+
+main h2{
+    font-size: calc(2px + 2.3vw);
+}
+main h4{
+    font-size: calc(2px + 1.8vw);
+}
+
+main p{
+    font-size: calc(2px + 0.8vw);
+}
+
+nav *{
+    font-size: calc(2px + 0.8vw);
+}
+
+main{
+    background-color: #FFE5F1;
+    padding: 20px 0;
+    height: 180vh;
+}
+
+main h2 {
+    color: #df00f8;
+    font: bold calc(2px + 4vw) Creepster, fantasy;
+}
+
+main h4 {
+    color: #e360f1;
+    font: bold calc(2px + 3vw) Creepster, fantasy;
+}
+main p{
+    width: 80%;
+    margin: auto;
+    color: #0b0ba3;
+    font: bold calc(2px + 2vw) "Cedarville Cursive", cursive;
+}
+
+main *{
+    margin-bottom: 3%;
+}
+
+footer p {
+    color: #0047c8;
+}

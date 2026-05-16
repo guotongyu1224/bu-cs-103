@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+      body {
+        padding: 2%;
+        font: 116px sans-serif;
+      }
+
+      #output{
+        color: #000087;
+      }
+    </style>
+    <title>Date | lab11-c</title>
+</head>
+
+<body>
+  <div id="output"></div>
+  <script>
+    let today = new Date();
+
+    let day = today.getDate();
+    let month = today.getMonth() + 1;
+    let year = today.getFullYear();
+
+    if (day < 10) {
+      day = '0' + day
+    }
+    if (month < 10) {
+      month = '0' + month
+    }
+
+    let out = document.getElementById("output");
+
+    out.innerHTML = day + "/" + month + "/" + year;
+
+
+  </script>
+</body>
+</html>
+

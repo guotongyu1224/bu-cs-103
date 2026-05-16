@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #9d1cf6;
+    text-align: center;
+}
+
+#page-wrapper{
+    width: 80vw;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#nav-main{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+header{
+    background-color: #ADA2FF;
+    padding: 1%;
+}
+
+header h1 {
+    color: #9c1bea;
+    font: bold calc(2px + 4.5vw) Creepster, fantasy;
+
+}
+
+header p{
+    color: #d43af6;
+    font: bold calc(2px + 1.3vw) Creepster, fantasy;
+
+}
+
+nav{
+    background-color: #C0DEFF;
+    padding: 3%;
+    width : 30%;
+}
+
+nav a{
+    color: #2e75f6;
+    text-decoration: none;
+}
+
+nav ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+nav li{
+    border: 4px solid #d887e8;
+    padding: 3%;
+    margin: 25% auto;
+    background-color: #edd598;
+    text-align: center;
+    width: 70%;
+}
+
+nav *{
+    font-size: calc(2px + 1vw);
+}
+
+main{
+    background-color: #5f82f6;
+    padding: 1% 2%;
+    height: 130vh;
+    text-align: center;
+    width: 70%;
+}
+
+main button{
+    font: normal calc(2px + 1.7vw) Creepster, fantasy;
+    justify-content: space-around;
+    color: #ebc0f4;
+    background-color: #ff0000;
+}
+
+#one{
+    display: block;
+}
+
+#two{
+    display: none;
+}
+
+#cute{
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+#scary{
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+main h2 {
+    color: #df00f8;
+    font: bold calc(2px + 3vw) Creepster, fantasy;
+}
+
+main p{
+    width: 80%;
+    margin: auto;
+    color: #0b0ba3;
+    font: bold calc(2px + 3vw) Creepster, fantasy;
+
+}
+
+main *{
+    margin-bottom: 3%;
+}
+
+footer{
+    background-color: #C0DEFF;
+}
+
+footer p {
+    color: #0047c8;
+}
+
+footer a {
+    color: #2e75f6;
+    text-decoration: none;
+}
+
+footer * {
+    font-size: calc(2px + 1vw);
+}
+
+@media screen and (max-width: 1000px) {
+    #nav-main{
+        flex-direction: column;
+    }
+
+    nav, main{
+        width: 100%;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    nav li{
+        width: 18%;
+        padding: 1%;
+        margin: 1%;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    main{
+        height: 100vh;
+    }
+
+    main*{
+        margin: 5% 0;
+    }
+}

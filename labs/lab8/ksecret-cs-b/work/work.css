@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FFD8DF;
+    text-align: center;
+}
+
+#page-wrapper{
+    width: 80vw;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#nav-main{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+header{
+    background-color: #A8DF8E;
+    padding: 1%;
+}
+
+header h1 {
+    color: #f3bc09;
+    font: bold calc(2px + 3vw) Lato, sans-serif;
+}
+
+header p{
+    color: #8d04ac;
+    font: normal calc(2px + 1vw) "Palyfair Display", serif;
+}
+
+nav{
+    background-color: #F0FFDF;
+    padding: 3%;
+    width : 30%;
+}
+
+nav a{
+    color: #e67809;
+    text-decoration: none;
+}
+
+nav ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+nav li{
+    border: 4px solid #d887e8;
+    padding: 3%;
+    margin: 25% auto;
+    background-color: #f1bbf0;
+    text-align: center;
+    width: 70%;
+}
+
+nav *{
+    font: normal calc(2px + 0.9vw) "Palyfair Display", serif;
+}
+
+main{
+    background-color: #FFAAB8;
+    padding: 20px 0;
+    height: 110vh;
+    text-align: center;
+    width: 70%;
+}
+
+main h2 {
+    color: #e840ae;
+    font: bold calc(2px + 2vw) Lato, sans-serif;
+}
+
+main ul {
+    color: #8f006d;
+}
+
+main li{
+    font: normal calc(2px + 1.3vw) "Palyfair Display", serif;
+}
+
+main a{
+    color: #e67809;
+    text-decoration: none;
+}
+
+main *{
+    margin-bottom: 3%;
+}
+
+footer{
+    background-color: #F0FFDF;
+}
+
+footer p {
+    color: #91032d;
+}
+
+footer a{
+    color: #e67809;
+    text-decoration: none;
+}
+
+footer * {
+    font: normal calc(2px + 1vw) "Palyfair Display", serif;
+}
+
+@media screen and (max-width: 1000px) {
+    #nav-main{
+        flex-direction: column;
+    }
+
+    nav, main{
+        width: 100%;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    nav li{
+        width: 18%;
+        padding: 1%;
+        margin: 1%;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    main{
+        height: 100vh;
+    }
+
+    main*{
+        margin: 5% 0;
+    }
+}
+
